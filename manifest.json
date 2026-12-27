@@ -1,7 +1,7 @@
 {
-  "name": "Gastos Mensuales 2026",
-  "short_name": "Gastos 2026",
-  "description": "Control de gastos mensuales personal",
+  "name": "Gastos Mensuales 2027",
+  "short_name": "Gastos 2027",
+  "description": "Control de gastos mensuales personal 2027",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0d0f14",
@@ -25,7 +25,7 @@
   ],
   "shortcuts": [
     {
-      "name": "Ver Gastos",
+      "name": "Ver Gastos 2027",
       "url": "./index.html",
       "icons": [
         {
